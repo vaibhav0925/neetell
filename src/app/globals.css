@@ -89,3 +89,7 @@
     letter-spacing: -0.01em;
   }
 }
+
+.logo_ticker{
+  @apply h-8 w-auto;
+}

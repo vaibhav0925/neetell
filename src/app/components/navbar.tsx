@@ -4,6 +4,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import Image from "next/image";
+import { px } from "framer-motion";
+import { NavButton } from "./NavButton";
 
 const navLinks = [
   { href: "/services", label: "Services" },
@@ -20,12 +23,19 @@ export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur">
       <nav className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-4">
-        {/* Logo */}
+        <Link href="/">
+          <Image
+            src="/logo.webp"
+            alt="NEETell"
+            width={150}
+            height={50}
+            priority
+          />
+        </Link>
         <Link
           href="/"
           className="shrink-0 font-serif text-xl font-bold tracking-tight text-brand-teal"
         >
-          NEETell
         </Link>
 
         {/* Desktop Navigation */}

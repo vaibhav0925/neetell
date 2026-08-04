@@ -1,5 +1,6 @@
 import Hero from "./components/Hero";
 import LogoTicker from "./components/LogoTicker";
+import { Testimonials } from "./components/Testimonials";
 
 
 export default function Home() {
@@ -7,6 +8,7 @@ export default function Home() {
     <div>
       <Hero/>
       <LogoTicker/>
+      <Testimonials/>
     </div>
   );
 }

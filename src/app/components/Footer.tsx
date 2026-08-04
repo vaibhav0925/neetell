@@ -16,6 +16,7 @@ export default function Footer(){
             </nav>
             <div className="flex justify-center gap-6 mt-6 ">
                 <Image src="/youtube.webp" alt="youtube" height={30} width={40} style={{ height:'auto' }} />
+                <link type="image/png" sizes="96x96" rel="icon" href=".../icons8-youtube-color-96.png"></link>
                 <Image src="/instagram.webp" alt="youtube" height={30} width={30} style={{ height:'auto' }} />
                 <Image src="/linkedin.webp" alt="youtube" height={30} width={30} style={{ height:'auto' }} />
                 <Image src="/twitterx.webp" alt="x" height={30} width={30} style={{ height:'auto' }} />

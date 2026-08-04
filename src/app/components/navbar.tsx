@@ -27,7 +27,7 @@ export default function SiteHeader() {
           <Image
             src="/logo.webp"
             alt="NEETell"
-            style={{ height:'auto' }}
+            style={{height:'auto'}}
             width={150}
             height={50}
             priority

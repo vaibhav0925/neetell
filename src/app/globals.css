@@ -112,3 +112,7 @@
   @apply mt-5 text-base leading-7 text-muted-foreground;
     font-family: var(--font-sans);
 }
+
+.card-feedback.collapsed {
+  @apply line-clamp-3;
+}

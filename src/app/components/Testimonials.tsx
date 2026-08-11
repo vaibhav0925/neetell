@@ -1,4 +1,6 @@
+"use client"
 import Image from "next/image"
+import { useState } from "react"
 
 const testimonial = [
   {
@@ -72,6 +74,9 @@ const thirdColumn = testimonial.slice(6, 9)
 
 
 export const Testimonials = () => {
+
+  const [expanded, setExpanded] = useState(false);
+
     return <section className="py-16 px-4 mx-auto bg-background text-foreground">
         <div className="max-w-3xl mx-auto text-center mb-12">
             <span className="text-xs font-sans font-bold tracking-wider text-brand-teal uppercase bg-brand-teal-soft px-3 py-1 rounded-full">
@@ -99,9 +104,15 @@ export const Testimonials = () => {
                           <p className="card-college">
                             {college}
                           </p>
-                          <p className="card-feedback">
+                          <p className={`card-feedback ${expanded ? "" : "collapsed"}`}>
                             {feedback}
                           </p>
+                          <button
+                            onClick={() => setExpanded(!expanded)}
+                            className="mt-2 text-primary font-medium hover:underline"
+                          >
+                            {expanded ? "Show Less" : "Read More..."}
+                          </button>
                         </div>
                       </div>
                   ))}
@@ -121,9 +132,15 @@ export const Testimonials = () => {
                           <p className="card-college">
                             {college}
                           </p>
-                          <p className="card-feedback">
+                          <p className={`card-feedback ${expanded ? "" : "collapsed"}`}>
                             {feedback}
                           </p>
+                          <button
+                            onClick={() => setExpanded(!expanded)}
+                            className="mt-2 text-primary font-medium hover:underline"
+                          >
+                            {expanded ? "Show Less" : "Read More..."}
+                          </button>
                         </div>
                       </div>
                   ))}
@@ -143,9 +160,15 @@ export const Testimonials = () => {
                           <p className="card-college">
                             {college}
                           </p>
-                          <p className="card-feedback">
+                          <p className={`card-feedback ${expanded ? "" : "collapsed"}`}>
                             {feedback}
                           </p>
+                          <button
+                            onClick={() => setExpanded(!expanded)}
+                            className="mt-2 text-primary font-medium hover:text-brand-teal"
+                          >
+                            {expanded ? "Show Less" : "Read More..."}
+                          </button>
                         </div>
                       </div>
                   ))}
